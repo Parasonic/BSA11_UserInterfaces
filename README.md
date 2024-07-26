@@ -3,6 +3,8 @@
 Summary:
 Designing visual forms is the responsibility of the UI designer. But usually the UI designer is not familiar with the importance of this task. The content of the screen forms and the movement between them is the responsibility of the analyst or UX designer, if there is one on the team. In this project, you will look at UI design from the analyst's perspective, and what the analyst should delegate to the designer to make visual interfaces user-friendly.
 
+💡 [Tap here](https://new.oprosso.net/p/4cb31ec3f47a4596bc758ea1861fb624) **to leave your feedback on the project**. It's anonymous and will help our team make your educational experience better. We recommend completing the survey immediately after the project.
+
 ## Contents
 
 1. [Chapter I](#chapter-i) \
@@ -420,5 +422,3 @@ For Task 1, describe the controls for inputting and correcting on screen forms.
    2. attributes stored during logging;
    3. service fields requiring logging.  
 5. Present in tabular form.
-
-💡 [Tap here](https://forms.yandex.ru/cloud/65b90a0173cee7089d967031/) **to leave your feedback on the project**. Product Team really tries to make your educational experience better.
