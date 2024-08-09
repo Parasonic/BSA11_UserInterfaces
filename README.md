@@ -36,7 +36,7 @@ When designing the UI for IT systems, three components come together:
 
 - The form in which data is presented;
 - The role behavior of users in the system; 
-- Content - the data on which actions are performed.
+- Content — the data on which actions are performed.
 
 **UX/UI design** deals with all of these. It is the design of any user interface where usability is as important as appearance.
 
@@ -52,7 +52,7 @@ When designing the UI for IT systems, three components come together:
 4. <https://www.youtube.com/watch?v=5z2GE2oYWd4&t=30s>
 5. <https://www.internet-technologies.ru/articles/kak-sozdat-poleznyy-wireframe.html>
 6. <https://habr.com/ru/post/158399/>
-7. Balsamiq и Figma [1/17 Welcome to the course! Balsamiq and Figma. Layout course for analysts - YouTube](https://www.youtube.com/watch?v=8p2V_wKsQM4&list=PL8qIJB9mtdxWReJ75yFRkOskCDNUGOXoE&index=1).
+7. Balsamiq и Figma [1/17 Welcome to the course! Balsamiq and Figma. Layout course for analysts — YouTube](https://www.youtube.com/watch?v=8p2V_wKsQM4&list=PL8qIJB9mtdxWReJ75yFRkOskCDNUGOXoE&index=1).
 
 ## Chapter II <div id="chapter-ii"></div>
 
@@ -103,7 +103,7 @@ Depending on the team environment, the analyst may develop layouts (sketches), p
 
 When two or more roles use the same data, even with different functions such as reading and correcting, it is better if both screens and data are similar in visualization. This is useful so that when a person changes roles, they don't have to get used to a different interface all over again.
 
-Usually the screen is divided into separate areas - frames. Each frame contains:
+Usually the screen is divided into separate areas — frames. Each frame contains:
 
 1) a list of instances of an entity (object) with a list of attributes by which an individual instance can be easily identified;
 2) a card with attributes of an instance;
