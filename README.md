@@ -7,28 +7,31 @@ Designing visual forms is the responsibility of the UI designer. But usually the
 
 ## Contents
 
-1. [Chapter I](#chapter-i) \
-   1.1. [Preamble](#11)
-2. [Chapter II](#chapter-ii) \
-   2.1. [Data Presentation Form](#21) \
-   2.2. [Roles and Key Scenarios](#22) \
-   2.3. [Screen Forms](#23)
-3. [Chapter III](#chapter-iii) \
-   3.1. [Task 1. Haircut Appointment](#31)
-4. [Chapter IV](#chapter-iv) \
-   4.1. [Exercise 00 — Choosing the Form of Product Presentation](#41) \
-   4.2. [Exercise 01 — Screen Forms of Classifiers and References](#42) \
-   4.3. [Exercise 02 — Data on the Screen Forms of Classifiers and References](#43) \
-   4.4. [Exercise 03 — Key Role Scenarios](#44) \
-   4.5. [Exercise 04 — List of Screen Forms](#45) \
-   4.6. [Exercise 05 — Screen Forms](#46) \
-   4.7. [Exercise 06 — Controls Description](#47)
+- [Chapter I](#chapter-i)
+   - [Preamble](#preamble)
+- [Chapter II](#chapter-ii)
+   - [General Rules](#general-rules)
+- [Chapter III](#chapter-iii)
+   - [1. Data Presentation Form](#1-data-presentation-form)
+   - [2. Roles and Key Scenarios](#2-roles-and-key-scenarios)
+   - [3. Screen Forms](#3-screen-forms)
+- [Chapter IV](#chapter-iv)
+   - [Description of tasks](#description-of-tasks)
+   - [Task 1. Haircut Appointment](#task-1-haircut-appointment)
+- [Chapter V](#chapter-v)
+   - [Exercise 00 — Choosing the Form of Product Presentation](#exercise-00--choosing-the-form-of-product-presentation)
+   - [Exercise 01 — Screen Forms of Classifiers and References](#exercise-01--screen-forms-of-classifiers-and-references)
+   - [Exercise 02 — Data on the Screen Forms of Classifiers and References](#exercise-02--data-on-the-screen-forms-of-classifiers-and-references)
+   - [Exercise 03 — Key Role Scenarios](#exercise-03--key-role-scenarios)
+   - [Exercise 04 — List of Screen Forms](#exercise-04--list-of-screen-forms)
+   - [Exercise 05 — Screen Forms](#exercise-05--screen-forms)
+   - [Exercise 06 — Controls Description](#exercise-06--controls-description)
 
-## Chapter I <div id="chapter-i"></div>
+## Chapter I
 
 ![Illustration](misc/images/IMG_6494.jpg)
 
-### Preamble <div id="11"></div>
+### Preamble
 
 Often the user interface is thought of as screen forms. In fact, visual forms are only one part of the user interface. 
 
@@ -49,16 +52,16 @@ When designing the UI for IT systems, three components come together:
 1. Karl Wiegers, Joy Beatty, "Software Requirements" 3rd edition, amplified. 
 2. Alan Cooper, Robert Reimann, David Cronin "About Face: The Essentials of Interaction Design".
 3. Y. Kupriyanov "[Requirements don't change, you're the one who failed to identify them. 10 techniques for checking the completeness of requirements](https://conf.uml2.ru/class/trebovaniya-ne-menyayutsya-eto-vy-ikh-nedovyyavili--10-tekhnik-proverki-polnoty-trebovanii.html)" LAF, 2018.
-4. <https://www.youtube.com/watch?v=5z2GE2oYWd4&t=30s>
-5. <https://www.internet-technologies.ru/articles/kak-sozdat-poleznyy-wireframe.html>
-6. <https://habr.com/ru/post/158399/>
-7. Balsamiq и Figma [1/17 Welcome to the course! Balsamiq and Figma. Layout course for analysts — YouTube](https://www.youtube.com/watch?v=8p2V_wKsQM4&list=PL8qIJB9mtdxWReJ75yFRkOskCDNUGOXoE&index=1).
+4. https://rutube.ru/video/e2575de02c74c784e1c3fd970bdcc018/?ysclid=m0m8n58e56609048185
+5. https://www.internet-technologies.ru/articles/kak-sozdat-poleznyy-wireframe.html
+6. https://habr.com/ru/post/158399/
+7. Balsamiq и Figma [1/17 Welcome to the course! Balsamiq and Figma. Layout course for analysts — YouTube](https://rutube.ru/video/e2575de02c74c784e1c3fd970bdcc018/?ysclid=m0m8n58e56609048185).
 
-## Chapter II <div id="chapter-ii"></div>
+## Chapter II
 
-### General Rules <div id="21"></div>
+### General Rules
 
-1. Along the way, you may feel a sense of uncertainty and a severe lack of information: that's OK. Remember, the information in the repository and on Google is always with you. So are your peers and Slack. Communicate. Search. Use common sense. Don't be afraid to make mistakes.
+1. Along the way, you may feel a sense of uncertainty and a severe lack of information: that's OK. Remember, the information in the repository and on Google is always with you. So are your peers and Rocket.Chat. Communicate. Search. Use common sense. Don't be afraid to make mistakes.
 2. Pay attention to sources of information. Check. Think. Analyse. Compare. 
 3. Look at the text of each assignment. Read it several times. 
 4. Read the examples carefully. There may be something in them that is not explicitly stated in the task itself.
@@ -71,39 +74,39 @@ When designing the UI for IT systems, three components come together:
 11. Always push only to the develop branch! The master branch will be ignored. Work in the src directory.
 12. There should be no files in your directory other than those specified in the tasks.
 
-## Chapter III <div id="chapter-iii"></div>
+## Chapter III 
 
-### 1. Data Presentation Form <div id="21"></div>
+### 1. Data Presentation Form
 
-The user experience depends largely on whether the application is appropriate for the device on which it runs and whether the device meets the user's needs. For example, calling a taxi or buying movie tickets using only a desktop computer and a high-resolution monitor is unlikely to satisfy the general public, and using a graphics editor on a mobile phone is unlikely to be popular with computer graphics specialists. Or sometimes it is important that the interface allows working in limited lighting conditions. The analyst should describe these parameters to the designer and, if necessary, specify several factors. For example, the system should work both on a desktop computer and on a mobile phone, and in this case designers often create two different visual interfaces.
+The user experience depends largely on whether the application is appropriate for the device on which it runs and whether the device meets the user's needs. For example, calling a taxi or buying movie tickets using only a desktop computer and a high-resolution monitor is unlikely to satisfy the general public, and using a graphics editor on a mobile phone is unlikely to appeal to computer graphics specialists. Or sometimes it is important that the interface allows working in limited lighting conditions. The analyst should describe these parameters to the designer and, if necessary, specify several factors. For example, the system should work both on a desktop computer and on a mobile phone, and in this case designers often create two different visual interfaces.
 
-Thus, the form of data presentation should be described as follows:
+Therefore, the form of data presentation should be described as follows
 
-1) The form factor of the product being designed. What kind of system and devices it will be used on:
-   - An application for everyday use at home on a mobile phone; 
-   - A specific application for a computer with a high resolution monitor;
-   - an application on a laptop/tablet for clients with a backlit keyboard;
-   - a system for a kiosk in a public place.
-2) Type of application: marketplace, enterprise system, gaming application, highly specialized system.
-3) Control method: keyboard, mouse, joystick, voice call.
-4) Localization requirements: geographical, language, time zone, other.
-5) Special features: special features for disabled users.
+1. The form factor of the product being designed. What kind of systems and devices it will be used on:
+   - An application for everyday use at home on a cell phone; 
+   - A specialized application for a computer with a high resolution monitor;
+   - An application on a laptop/tablet for clients with a backlit keyboard;
+   - A system for a kiosk in a public place.
+2. Type of application: marketplace, enterprise system, gaming application, highly specialized system.
+3. Control method: keyboard, mouse, joystick, voice call.
+4. Localization requirements: geographical, language, time zone, other.
+5. Special features: special features for disabled users.
 
-### 2. Roles and Key Scenarios <div id="22"></div>
+### 2. Roles and Key Scenarios
 
 Scenario is a visual schematic representation of how the user solves his/her task with the help of the site/program, what helps him/her and what prevents him/her from achieving the goal.
 
-A key scenario is the interaction of a user in a certain role with the system within the framework of his/her target tasks. For example, for a barbershop client, the target task is to book a service. And the registration task is not the target task, but only the one that provides the ability to book the service after registration.
+A key scenario is the interaction of a user in a particular role with the system in the context of his/her target tasks. For example, for a barbershop client, the target task is to book a service. And the registration task is not the target task, but only the one that provides the ability to book the service after registration.
 
-When working out the key scenarios, sketches of the tasks or parts of tasks are created. They are linked together to get a holistic picture of the process. An example of a key scenario is the dialog box map shown in Chapter 12 of Karl Wiegers' book.
+When working out the key scenarios, sketches of tasks or parts of tasks are created. They are linked together to get a holistic picture of the process. An example of a key scenario is the dialog box map shown in Chapter 12 of Karl Wiegers' book.
 
-### 3. Screen Forms <div id="23"></div>
+### 3. Screen Forms
 
 Depending on the team environment, the analyst may develop layouts (sketches), prototypes, and describe functions called in the screen interface, referring to standards adopted by the team.
 
 When two or more roles use the same data, even with different functions such as reading and correcting, it is better if both screens and data are similar in visualization. This is useful so that when a person changes roles, they don't have to get used to a different interface all over again.
 
-Usually the screen is divided into separate areas — frames. Each frame contains:
+Usually, the screen is divided into separate areas — frames. Each frame contains:
 
 1) a list of instances of an entity (object) with a list of attributes by which an individual instance can be easily identified;
 2) a card with attributes of an instance;
@@ -123,11 +126,11 @@ Also specify:
 
 It is useful to draw a UI sketch even by hand, scan it and attach it to the description. Comfortable sketches (layouts, mocaps) can be done with Balsamiq and Figma tools.
 
-## Chapter IV <div id="chapter-iv"></div>
+## Chapter IV 
 
 ### Description of tasks
 
-### Task 1. Haircut Appointment <div id="31"></div>
+### Task 1. Haircut Appointment 
 
 The management of a chain of barbershops decided to implement an online booking system. The main objective is to develop the business by expanding the customer base through the possibility of online registration, as well as to reduce employee labour costs and manual labour by automatically informing customers through communication channels. 
 
@@ -156,7 +159,7 @@ Each master has the ability to view the schedule and appointments for their serv
 **Main scenario:**
 
 1. The client opens the registration page.
-2. The client enters the phone number and name (patronymic).
+2. The client enters their phone number and name (patronymic).
 3. The system confirms that the phone is not registered in the system.
 4. The client enters the preferred password.
 5. The system informs the password level (weak, medium, high).
@@ -183,14 +186,14 @@ Each master has the ability to view the schedule and appointments for their serv
 **Main scenario:**
 
 1. The manager opens the client registration page.
-2. The manager enters the phone number and name that the client provided over the phone.
+2. The manager enters the phone number and name provided by the client over the phone.
 3. The system confirms that the phone is not registered in the system.
-4. The system registers the client, generates a temporary password, sends a sms to the client's phone about registration with name, login, temporary password.
+4. The system registers the client, generates a temporary password, sends a SMS to the client's phone about registration with name, login, temporary password.
 
 **Alternative scenario:**
 
 1. The entered phone is registered in the system:
-   1. The system informs that such phone number is registered in the system.
+   1. The system informs that this such phone number is registered in the system.
    2. Client enters another phone number (2.) or refuses to register.
 
 **UC02 Create master schedule**
@@ -235,16 +238,16 @@ Each master has the ability to view the schedule and appointments for their serv
 **Main scenario:**
 
 1. The client opens the slot selection page.
-2. The system generates a list of free slots.
-3. The client selects a time service slot (date, time) from the free slots.
-4. The system generates a list of services that can be selected.
-5. The client selects a service from the selectable ones.
-6. The system generates a list of masters allowed for selection.
-7. The client selects a master from the selectable ones.
+2. The system generates a list of available slots.
+3. The client selects a time service slot (date, time) from the available slots.
+4. The system generates a list of services to choose from.
+5. The client selects a service from the available ones.
+6. The system generates a list of selectable masters.
+7. The client selects one of the available masters.
 8. The system confirms that the selected slot is not booked in the system by another client.
 9. The client confirms the slot reservation.
-10. The system assigns the slot: date, time, master, service.
-11. The system sends a sms to the client about service booking to the phone number specified during registration.
+10. The system allocates the slot: date, time, master, service.
+11. The system sends the client an SMS about the service reservation to the phone number specified during registration.
 
 **Alternative scenarios:**
 
@@ -257,24 +260,24 @@ Each master has the ability to view the schedule and appointments for their serv
    6. The system sends an SMS to the client's phone number about booking a slot (date, time).
 2. Slot selection by the master.
 
-## Chapter V <div id="chapter-v"></div>
+## Chapter V
 
-### Exercise 00 — Choosing the Form of Product Presentation <div id="41"></div>
+### Exercise 00 — Choosing the Form of Product Presentation
 
 For task 1, specify the form of product presentation:
 
 1. Specify the device(s) on which the software product will be used. 
 2. Specify the type of the software product.
-3. Specify the method(s) of managing the product.
-4. Specify the need(s) for localization.
+3. Specify the method(s) for managing the product.
+4. Specify the localization need(s).
 5. Present in tabular form.
 
-### Exercise 01 — Screen Forms of Classifiers and References <div id="42"></div>
+### Exercise 01 — Screen Forms of Classifiers and References
 
 For Task 1, describe the screen forms of classifiers and references.
 
 1. Make a list of classifiers and references, specify:
-   1. name of the classifier/ reference; 
+   1. name of the classifier/reference; 
    2. related references and classifiers that are required to be filled in.
 2. Develop (draw by any method) layouts (sketches) of the screen forms of classifiers/references:
    1. specify the name of the classifier/references;
@@ -288,20 +291,20 @@ For Task 1, describe the screen forms of classifiers and references.
       1. in the classifier;
       2. in other parts of the system. 
 4. Describe additional operations:
-   1. sorting, sort fields, default state;
-   2. filtering, filter fields, saving filters, messages in case of no result;
-   3. searching, search fields, match accuracy, messages in case of no result;
+   1. sorting, sorting fields, default state;
+   2. filtering, filter fields, saving filters, no result messages;
+   3. searching, search fields, match accuracy, no result messages;
    4. duplication from another record when adding (if any);
-   5. calculation of totals (if any).
+   5. calculating sums (if any).
 5. Specify logging:
-   1. operations requiring logging;
+   1. operations that require logging;
    2. attributes stored during logging;
    3. command fields that require logging (date, time, user, other).
-6. Submit the results in tabular form in several tables.
+6. Submit results in tabular form in multiple tables.
 
-### Exercise 02 — Data on the Screen Forms of Classifiers and References <div id="43"></div>
+### Exercise 02 — Data on the Screen Forms of Classifiers and References
 
-For Task 1, describe the data on the screen forms of classifiers and references. For each classifier and reference specify:
+For Task 1, describe the data on the screen forms of the classifiers and references. For each classifier and reference, specify:
 
 1. The fields on the list screen:
    1. short name of the field;
@@ -313,16 +316,16 @@ For Task 1, describe the data on the screen forms of classifiers and references.
       4. default value;
       5. visualization of fields in case of undefined values;
       6. method of visualization in case of fields exceeding the screen boundaries;
-      7. selection from the classifier / reference;
+      7. selection from the classifier/reference;
       8. conditions/restrictions/checks;
-      9. error/warning message.
+      9. error/warning messages.
 2. Describe the needs for:
    1. pagination (numbering of records);
    2. calculation of sums (number of records / sum / average / etc.).
 3. Checks and error messages for incorrect data entry.
 4. Submit the result in tabular form.
 
-### Exercise 03 — Key Role Scenarios <div id="44"></div>
+### Exercise 03 — Key Role Scenarios
 
 For Task 1: 
 
@@ -341,7 +344,7 @@ For Task 1:
    5. Specify the main purpose of each screen.
 4. Indicate the beginning and end with the corresponding elements.
 
-### Exercise 04 — List of Screen Forms <div id="45"></div> 
+### Exercise 04 — List of Screen Forms
 
 For Task 1: 
 
@@ -357,7 +360,7 @@ For Task 1:
    5. access rights of each role to the data represented in the screen.
 3. Submit in tabular form.
 
-### Exercise 05 — Screen Forms <div id="46"></div>
+### Exercise 05 — Screen Forms
 
 For Task 1, for each screen form listed in Ex.04:
 
@@ -399,7 +402,7 @@ For Task 1, for each screen form listed in Ex.04:
    3. service fields requiring logging.  
 6. Present the results in tabular form, possibly in several tables.
 
-### Exercise 06 — Controls Description <div id="47"></div>
+### Exercise 06 — Controls Description
 
 For Task 1, describe the controls for inputting and correcting on screen forms.
 
